@@ -1,0 +1,1321 @@
+{
+ "free": {
+  "manage": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t4"
+   ],
+   "t_all": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "_:t4"
+   ],
+   "t_locked": [
+    "_:t3"
+   ]
+  },
+  "automod": {
+   "n": [
+    "auto-timeouts:n0",
+    "auto-timeouts:n1",
+    "heat-settings:n0",
+    "heat-settings:n1",
+    "mentions-lockdown:n0",
+    "mentions-lockdown:n1"
+   ],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-timeouts:t0",
+    "heat-settings:t0",
+    "general:t0",
+    "mentions-lockdown:t0"
+   ],
+   "t_all": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-timeouts:t0",
+    "auto-timeouts:t1",
+    "heat-settings:t0",
+    "general:t0",
+    "mentions-lockdown:t0"
+   ],
+   "t_locked": [
+    "auto-timeouts:t1"
+   ]
+  },
+  "antinuke": {
+   "n": [],
+   "s": [],
+   "c": [
+    "auto-quarantine:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "status:t0",
+    "status:t2",
+    "auto-quarantine:t0",
+    "auto-quarantine:t2",
+    "auto-quarantine:t3",
+    "auto-quarantine:t4"
+   ],
+   "t_all": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-quarantine:t0",
+    "auto-quarantine:t1",
+    "auto-quarantine:t2",
+    "auto-quarantine:t3",
+    "auto-quarantine:t4"
+   ],
+   "t_locked": [
+    "status:t1",
+    "auto-quarantine:t1"
+   ]
+  },
+  "joingate": {
+   "n": [
+    "account-age:n0"
+   ],
+   "s": [
+    "bot-additions:s0",
+    "unverified-bot-additions:s0",
+    "no-avatar:s0",
+    "suspicious-account:s0",
+    "advertising-name:s0",
+    "account-age:s0",
+    "username:s0"
+   ],
+   "c": [
+    "username:c0",
+    "username:c1"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "bot-additions:t0",
+    "unverified-bot-additions:t0",
+    "no-avatar:t0",
+    "suspicious-account:t0",
+    "advertising-name:t0",
+    "account-age:t0",
+    "account-age:t1",
+    "username:t0",
+    "username:t1"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "bot-additions:t0",
+    "unverified-bot-additions:t0",
+    "no-avatar:t0",
+    "suspicious-account:t0",
+    "advertising-name:t0",
+    "account-age:t0",
+    "account-age:t1",
+    "username:t0",
+    "username:t1"
+   ],
+   "t_locked": []
+  },
+  "verification": {
+   "n": [
+    "general:n0",
+    "wolf-captcha:n0",
+    "wolf-captcha:n1",
+    "wolf-captcha:n2",
+    "wolf-captcha:n3"
+   ],
+   "s": [
+    "general:s0",
+    "general:s1",
+    "general:s2",
+    "general:s3"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "wolf-captcha:t0",
+    "wolf-captcha:t1",
+    "wolf-captcha:t2"
+   ],
+   "t_locked": [
+    "wolf-captcha:t0",
+    "wolf-captcha:t1",
+    "wolf-captcha:t2"
+   ]
+  },
+  "wizard": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "misc": {
+   "n": [
+    "moderation-commands:n0",
+    "moderation-commands:n1"
+   ],
+   "s": [
+    "statics:s0",
+    "statics:s1",
+    "statics:s2",
+    "statics:s3"
+   ],
+   "c": [],
+   "i": [
+    "general:i0"
+   ],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "general:t4",
+    "moderation-commands:t0",
+    "moderation-commands:t1",
+    "moderation-commands:t2",
+    "moderation-commands:t3"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "general:t4",
+    "moderation-commands:t0",
+    "moderation-commands:t1",
+    "moderation-commands:t2",
+    "moderation-commands:t3"
+   ],
+   "t_locked": []
+  },
+  "permits": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "logging": {
+   "n": [],
+   "s": [
+    "wolf-logs:s0",
+    "mod-logs:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "wolf-logs:t0",
+    "wolf-logs:t1",
+    "wolf-logs:t2",
+    "wolf-logs:t3",
+    "wolf-logs:t4",
+    "wolf-logs:t5",
+    "wolf-logs:t6",
+    "mod-logs:t0",
+    "mod-logs:t1",
+    "mod-logs:t2",
+    "mod-logs:t3",
+    "mod-logs:t4",
+    "mod-logs:t5",
+    "mod-logs:t6"
+   ],
+   "t_all": [
+    "wolf-logs:t0",
+    "wolf-logs:t1",
+    "wolf-logs:t2",
+    "wolf-logs:t3",
+    "wolf-logs:t4",
+    "wolf-logs:t5",
+    "wolf-logs:t6",
+    "mod-logs:t0",
+    "mod-logs:t1",
+    "mod-logs:t2",
+    "mod-logs:t3",
+    "mod-logs:t4",
+    "mod-logs:t5",
+    "mod-logs:t6"
+   ],
+   "t_locked": []
+  },
+  "backups": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [
+    "backups:t0",
+    "backups:t1",
+    "backups:t2",
+    "backups:t3"
+   ],
+   "t_locked": [
+    "backups:t0",
+    "backups:t1",
+    "backups:t2",
+    "backups:t3"
+   ]
+  },
+  "lockdown": {
+   "n": [
+    "lockdown-settings:n0"
+   ],
+   "s": [
+    "lockdown-settings:s0"
+   ],
+   "c": [
+    "lockdown-settings:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "lockdown-settings:t0",
+    "lockdown-settings:t1",
+    "lockdown-settings:t2"
+   ],
+   "t_all": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "lockdown-settings:t0",
+    "lockdown-settings:t1",
+    "lockdown-settings:t2"
+   ],
+   "t_locked": []
+  },
+  "appeals": {
+   "n": [
+    "appeals:n0"
+   ],
+   "s": [
+    "appeals:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "appeals:t0",
+    "appeals:t1",
+    "appeals:t2"
+   ],
+   "t_all": [
+    "appeals:t0",
+    "appeals:t1",
+    "appeals:t2"
+   ],
+   "t_locked": []
+  },
+  "amfilters": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "fspam": {
+   "n": [
+    "regular-message:n0",
+    "regular-message:n1",
+    "similar-message:n0",
+    "similar-message:n1",
+    "characters:n0",
+    "characters:n1",
+    "characters:n2",
+    "mentions:n0",
+    "mentions:n1",
+    "emojis:n0",
+    "emojis:n1",
+    "attachments:n0",
+    "attachments:n1"
+   ],
+   "s": [
+    "regular-message:s0",
+    "similar-message:s0",
+    "characters:s0",
+    "mentions:s0",
+    "emojis:s0",
+    "attachments:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "regular-message:t0",
+    "similar-message:t0",
+    "characters:t0",
+    "mentions:t0",
+    "emojis:t0",
+    "attachments:t0"
+   ],
+   "t_all": [
+    "regular-message:t0",
+    "similar-message:t0",
+    "characters:t0",
+    "mentions:t0",
+    "emojis:t0",
+    "attachments:t0"
+   ],
+   "t_locked": []
+  },
+  "finvite": {
+   "n": [
+    "invite-links:n0",
+    "invite-links:n1"
+   ],
+   "s": [
+    "invite-links:s0"
+   ],
+   "c": [
+    "allowed-servers:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "invite-links:t0"
+   ],
+   "t_all": [
+    "invite-links:t0"
+   ],
+   "t_locked": []
+  },
+  "fmal": {
+   "n": [
+    "malicious-links:n0",
+    "malicious-links:n1"
+   ],
+   "s": [
+    "malicious-links:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "malicious-links:t0",
+    "malicious-links:t1"
+   ],
+   "t_all": [
+    "malicious-links:t0",
+    "malicious-links:t1"
+   ],
+   "t_locked": []
+  },
+  "fnsfw": {
+   "n": [
+    "nsfw-links:n0",
+    "nsfw-links:n1"
+   ],
+   "s": [
+    "nsfw-links:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "nsfw-links:t0",
+    "nsfw-links:t1"
+   ],
+   "t_all": [
+    "nsfw-links:t0",
+    "nsfw-links:t1"
+   ],
+   "t_locked": []
+  },
+  "fword": {
+   "n": [
+    "word-blacklist:n0"
+   ],
+   "s": [
+    "word-blacklist:s0"
+   ],
+   "c": [
+    "strict-words:c0",
+    "wildcard-words:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "word-blacklist:t0",
+    "word-blacklist:t1",
+    "word-blacklist:t2",
+    "word-blacklist:t3"
+   ],
+   "t_all": [
+    "word-blacklist:t0",
+    "word-blacklist:t1",
+    "word-blacklist:t2",
+    "word-blacklist:t3"
+   ],
+   "t_locked": []
+  },
+  "flink": {
+   "n": [
+    "link-blacklist:n0",
+    "link-blacklist:n1"
+   ],
+   "s": [
+    "link-blacklist:s0"
+   ],
+   "c": [
+    "link-blacklist:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "link-blacklist:t0"
+   ],
+   "t_all": [
+    "link-blacklist:t0"
+   ],
+   "t_locked": []
+  },
+  "amdiscord": {
+   "n": [],
+   "s": [
+    "discord-automod:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "discord-automod:t0",
+    "discord-automod:t1",
+    "discord-automod:t2",
+    "discord-automod:t3"
+   ],
+   "t_all": [
+    "discord-automod:t0",
+    "discord-automod:t1",
+    "discord-automod:t2",
+    "discord-automod:t3"
+   ],
+   "t_locked": []
+  },
+  "amwhite": {
+   "n": [],
+   "s": [
+    "roles:s0",
+    "channels:s0",
+    "categories:s0",
+    "webhooks:s0"
+   ],
+   "c": [
+    "members:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "ampanic": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [
+    "auto-mod-panic-mode:t0",
+    "auto-mod-panic-mode:t1",
+    "auto-mod-panic-mode:t2"
+   ],
+   "t_locked": [
+    "auto-mod-panic-mode:t0",
+    "auto-mod-panic-mode:t1",
+    "auto-mod-panic-mode:t2"
+   ]
+  },
+  "anfilters": {
+   "n": [
+    "kicks-bans:n0",
+    "kicks-bans:n1",
+    "kicks-bans:n2",
+    "channel-creations:n0",
+    "channel-creations:n1",
+    "channel-creations:n2",
+    "channel-deletions:n0",
+    "channel-deletions:n1",
+    "channel-deletions:n2",
+    "role-creations:n0",
+    "role-creations:n1",
+    "role-creations:n2",
+    "role-deletions:n0",
+    "role-deletions:n1",
+    "role-deletions:n2",
+    "webhook-creations:n0",
+    "webhook-creations:n1",
+    "webhook-creations:n2",
+    "webhook-deletions:n0",
+    "webhook-deletions:n1",
+    "webhook-deletions:n2"
+   ],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "kicks-bans:t0",
+    "channel-creations:t0",
+    "channel-deletions:t0",
+    "role-creations:t0",
+    "role-deletions:t0"
+   ],
+   "t_all": [
+    "kicks-bans:t0",
+    "channel-creations:t0",
+    "channel-deletions:t0",
+    "role-creations:t0",
+    "role-deletions:t0",
+    "webhook-creations:t0",
+    "webhook-deletions:t0"
+   ],
+   "t_locked": [
+    "webhook-creations:t0",
+    "webhook-deletions:t0"
+   ]
+  },
+  "anpanic": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [
+    "anti-nuke-panic-mode:t0",
+    "anti-nuke-panic-mode:t1",
+    "anti-nuke-panic-mode:t2"
+   ],
+   "t_locked": [
+    "anti-nuke-panic-mode:t0",
+    "anti-nuke-panic-mode:t1",
+    "anti-nuke-panic-mode:t2"
+   ]
+  },
+  "jraid": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [
+    "join-raid:t0",
+    "join-raid:t1",
+    "join-raid:t2"
+   ],
+   "t_locked": [
+    "join-raid:t0",
+    "join-raid:t1",
+    "join-raid:t2"
+   ]
+  }
+ },
+ "premium": {
+  "manage": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "_:t4"
+   ],
+   "t_all": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "_:t4"
+   ],
+   "t_locked": []
+  },
+  "automod": {
+   "n": [
+    "auto-timeouts:n0",
+    "auto-timeouts:n1",
+    "heat-settings:n0",
+    "heat-settings:n1",
+    "mentions-lockdown:n0",
+    "mentions-lockdown:n1"
+   ],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-timeouts:t0",
+    "auto-timeouts:t1",
+    "heat-settings:t0",
+    "general:t0",
+    "mentions-lockdown:t0"
+   ],
+   "t_all": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-timeouts:t0",
+    "auto-timeouts:t1",
+    "heat-settings:t0",
+    "general:t0",
+    "mentions-lockdown:t0"
+   ],
+   "t_locked": []
+  },
+  "antinuke": {
+   "n": [],
+   "s": [],
+   "c": [
+    "auto-quarantine:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-quarantine:t0",
+    "auto-quarantine:t1",
+    "auto-quarantine:t2",
+    "auto-quarantine:t3",
+    "auto-quarantine:t4"
+   ],
+   "t_all": [
+    "status:t0",
+    "status:t1",
+    "status:t2",
+    "auto-quarantine:t0",
+    "auto-quarantine:t1",
+    "auto-quarantine:t2",
+    "auto-quarantine:t3",
+    "auto-quarantine:t4"
+   ],
+   "t_locked": []
+  },
+  "joingate": {
+   "n": [
+    "account-age:n0"
+   ],
+   "s": [
+    "bot-additions:s0",
+    "unverified-bot-additions:s0",
+    "no-avatar:s0",
+    "suspicious-account:s0",
+    "advertising-name:s0",
+    "account-age:s0",
+    "username:s0"
+   ],
+   "c": [
+    "username:c0",
+    "username:c1"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "bot-additions:t0",
+    "unverified-bot-additions:t0",
+    "no-avatar:t0",
+    "suspicious-account:t0",
+    "advertising-name:t0",
+    "account-age:t0",
+    "account-age:t1",
+    "username:t0",
+    "username:t1"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "bot-additions:t0",
+    "unverified-bot-additions:t0",
+    "no-avatar:t0",
+    "suspicious-account:t0",
+    "advertising-name:t0",
+    "account-age:t0",
+    "account-age:t1",
+    "username:t0",
+    "username:t1"
+   ],
+   "t_locked": []
+  },
+  "verification": {
+   "n": [
+    "general:n0",
+    "wolf-captcha:n0",
+    "wolf-captcha:n1",
+    "wolf-captcha:n2",
+    "wolf-captcha:n3"
+   ],
+   "s": [
+    "general:s0",
+    "general:s1",
+    "general:s2",
+    "general:s3"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "wolf-captcha:t0",
+    "wolf-captcha:t1",
+    "wolf-captcha:t2"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "wolf-captcha:t0",
+    "wolf-captcha:t1",
+    "wolf-captcha:t2"
+   ],
+   "t_locked": []
+  },
+  "wizard": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "misc": {
+   "n": [
+    "moderation-commands:n0",
+    "moderation-commands:n1"
+   ],
+   "s": [
+    "statics:s0",
+    "statics:s1",
+    "statics:s2",
+    "statics:s3"
+   ],
+   "c": [],
+   "i": [
+    "general:i0"
+   ],
+   "dup": [],
+   "t_legacy": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "general:t4",
+    "moderation-commands:t0",
+    "moderation-commands:t1",
+    "moderation-commands:t2",
+    "moderation-commands:t3"
+   ],
+   "t_all": [
+    "general:t0",
+    "general:t1",
+    "general:t2",
+    "general:t3",
+    "general:t4",
+    "moderation-commands:t0",
+    "moderation-commands:t1",
+    "moderation-commands:t2",
+    "moderation-commands:t3"
+   ],
+   "t_locked": []
+  },
+  "permits": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "logging": {
+   "n": [],
+   "s": [
+    "wolf-logs:s0",
+    "mod-logs:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "wolf-logs:t0",
+    "wolf-logs:t1",
+    "wolf-logs:t2",
+    "wolf-logs:t3",
+    "wolf-logs:t4",
+    "wolf-logs:t5",
+    "wolf-logs:t6",
+    "mod-logs:t0",
+    "mod-logs:t1",
+    "mod-logs:t2",
+    "mod-logs:t3",
+    "mod-logs:t4",
+    "mod-logs:t5",
+    "mod-logs:t6"
+   ],
+   "t_all": [
+    "wolf-logs:t0",
+    "wolf-logs:t1",
+    "wolf-logs:t2",
+    "wolf-logs:t3",
+    "wolf-logs:t4",
+    "wolf-logs:t5",
+    "wolf-logs:t6",
+    "mod-logs:t0",
+    "mod-logs:t1",
+    "mod-logs:t2",
+    "mod-logs:t3",
+    "mod-logs:t4",
+    "mod-logs:t5",
+    "mod-logs:t6"
+   ],
+   "t_locked": []
+  },
+  "backups": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "backups:t0",
+    "backups:t1",
+    "backups:t2",
+    "backups:t3"
+   ],
+   "t_all": [
+    "backups:t0",
+    "backups:t1",
+    "backups:t2",
+    "backups:t3"
+   ],
+   "t_locked": []
+  },
+  "lockdown": {
+   "n": [
+    "lockdown-settings:n0"
+   ],
+   "s": [
+    "lockdown-settings:s0"
+   ],
+   "c": [
+    "lockdown-settings:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "lockdown-settings:t0",
+    "lockdown-settings:t1",
+    "lockdown-settings:t2"
+   ],
+   "t_all": [
+    "_:t0",
+    "_:t1",
+    "_:t2",
+    "_:t3",
+    "lockdown-settings:t0",
+    "lockdown-settings:t1",
+    "lockdown-settings:t2"
+   ],
+   "t_locked": []
+  },
+  "appeals": {
+   "n": [
+    "appeals:n0"
+   ],
+   "s": [
+    "appeals:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "appeals:t0",
+    "appeals:t1",
+    "appeals:t2"
+   ],
+   "t_all": [
+    "appeals:t0",
+    "appeals:t1",
+    "appeals:t2"
+   ],
+   "t_locked": []
+  },
+  "amfilters": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "fspam": {
+   "n": [
+    "regular-message:n0",
+    "regular-message:n1",
+    "similar-message:n0",
+    "similar-message:n1",
+    "characters:n0",
+    "characters:n1",
+    "characters:n2",
+    "mentions:n0",
+    "mentions:n1",
+    "emojis:n0",
+    "emojis:n1",
+    "attachments:n0",
+    "attachments:n1"
+   ],
+   "s": [
+    "regular-message:s0",
+    "similar-message:s0",
+    "characters:s0",
+    "mentions:s0",
+    "emojis:s0",
+    "attachments:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "regular-message:t0",
+    "similar-message:t0",
+    "characters:t0",
+    "mentions:t0",
+    "emojis:t0",
+    "attachments:t0"
+   ],
+   "t_all": [
+    "regular-message:t0",
+    "similar-message:t0",
+    "characters:t0",
+    "mentions:t0",
+    "emojis:t0",
+    "attachments:t0"
+   ],
+   "t_locked": []
+  },
+  "finvite": {
+   "n": [
+    "invite-links:n0",
+    "invite-links:n1"
+   ],
+   "s": [
+    "invite-links:s0"
+   ],
+   "c": [
+    "allowed-servers:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "invite-links:t0"
+   ],
+   "t_all": [
+    "invite-links:t0"
+   ],
+   "t_locked": []
+  },
+  "fmal": {
+   "n": [
+    "malicious-links:n0",
+    "malicious-links:n1"
+   ],
+   "s": [
+    "malicious-links:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "malicious-links:t0",
+    "malicious-links:t1"
+   ],
+   "t_all": [
+    "malicious-links:t0",
+    "malicious-links:t1"
+   ],
+   "t_locked": []
+  },
+  "fnsfw": {
+   "n": [
+    "nsfw-links:n0",
+    "nsfw-links:n1"
+   ],
+   "s": [
+    "nsfw-links:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "nsfw-links:t0",
+    "nsfw-links:t1"
+   ],
+   "t_all": [
+    "nsfw-links:t0",
+    "nsfw-links:t1"
+   ],
+   "t_locked": []
+  },
+  "fword": {
+   "n": [
+    "word-blacklist:n0"
+   ],
+   "s": [
+    "word-blacklist:s0"
+   ],
+   "c": [
+    "strict-words:c0",
+    "wildcard-words:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "word-blacklist:t0",
+    "word-blacklist:t1",
+    "word-blacklist:t2",
+    "word-blacklist:t3"
+   ],
+   "t_all": [
+    "word-blacklist:t0",
+    "word-blacklist:t1",
+    "word-blacklist:t2",
+    "word-blacklist:t3"
+   ],
+   "t_locked": []
+  },
+  "flink": {
+   "n": [
+    "link-blacklist:n0",
+    "link-blacklist:n1"
+   ],
+   "s": [
+    "link-blacklist:s0"
+   ],
+   "c": [
+    "link-blacklist:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "link-blacklist:t0"
+   ],
+   "t_all": [
+    "link-blacklist:t0"
+   ],
+   "t_locked": []
+  },
+  "amdiscord": {
+   "n": [],
+   "s": [
+    "discord-automod:s0"
+   ],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "discord-automod:t0",
+    "discord-automod:t1",
+    "discord-automod:t2",
+    "discord-automod:t3"
+   ],
+   "t_all": [
+    "discord-automod:t0",
+    "discord-automod:t1",
+    "discord-automod:t2",
+    "discord-automod:t3"
+   ],
+   "t_locked": []
+  },
+  "amwhite": {
+   "n": [],
+   "s": [
+    "roles:s0",
+    "channels:s0",
+    "categories:s0",
+    "webhooks:s0"
+   ],
+   "c": [
+    "members:c0"
+   ],
+   "i": [],
+   "dup": [],
+   "t_legacy": [],
+   "t_all": [],
+   "t_locked": []
+  },
+  "ampanic": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "auto-mod-panic-mode:t0",
+    "auto-mod-panic-mode:t1",
+    "auto-mod-panic-mode:t2"
+   ],
+   "t_all": [
+    "auto-mod-panic-mode:t0",
+    "auto-mod-panic-mode:t1",
+    "auto-mod-panic-mode:t2"
+   ],
+   "t_locked": []
+  },
+  "anfilters": {
+   "n": [
+    "kicks-bans:n0",
+    "kicks-bans:n1",
+    "kicks-bans:n2",
+    "channel-creations:n0",
+    "channel-creations:n1",
+    "channel-creations:n2",
+    "channel-deletions:n0",
+    "channel-deletions:n1",
+    "channel-deletions:n2",
+    "role-creations:n0",
+    "role-creations:n1",
+    "role-creations:n2",
+    "role-deletions:n0",
+    "role-deletions:n1",
+    "role-deletions:n2",
+    "webhook-creations:n0",
+    "webhook-creations:n1",
+    "webhook-creations:n2",
+    "webhook-deletions:n0",
+    "webhook-deletions:n1",
+    "webhook-deletions:n2"
+   ],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "kicks-bans:t0",
+    "channel-creations:t0",
+    "channel-deletions:t0",
+    "role-creations:t0",
+    "role-deletions:t0",
+    "webhook-creations:t0",
+    "webhook-deletions:t0"
+   ],
+   "t_all": [
+    "kicks-bans:t0",
+    "channel-creations:t0",
+    "channel-deletions:t0",
+    "role-creations:t0",
+    "role-deletions:t0",
+    "webhook-creations:t0",
+    "webhook-deletions:t0"
+   ],
+   "t_locked": []
+  },
+  "anpanic": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "anti-nuke-panic-mode:t0",
+    "anti-nuke-panic-mode:t1",
+    "anti-nuke-panic-mode:t2"
+   ],
+   "t_all": [
+    "anti-nuke-panic-mode:t0",
+    "anti-nuke-panic-mode:t1",
+    "anti-nuke-panic-mode:t2"
+   ],
+   "t_locked": []
+  },
+  "jraid": {
+   "n": [],
+   "s": [],
+   "c": [],
+   "i": [],
+   "dup": [],
+   "t_legacy": [
+    "join-raid:t0",
+    "join-raid:t1",
+    "join-raid:t2"
+   ],
+   "t_all": [
+    "join-raid:t0",
+    "join-raid:t1",
+    "join-raid:t2"
+   ],
+   "t_locked": []
+  }
+ }
+}
