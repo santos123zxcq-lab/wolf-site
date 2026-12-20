@@ -1919,9 +1919,17 @@ addEventListener('hashchange',function(){set(false)});addEventListener('keydown'
   function renderGuilds(){
     var box=document.querySelector('#ctl .s3'), tpl=$('srv'); if(!box||!tpl)return;
     all('.srv[data-gid]',box).forEach(function(e){e.remove()});
+    all('.srvnote',box).forEach(function(e){e.remove()});
     var list=jp(ssg('wolfGuilds'))||[];
     if(!list.length){tpl.hidden=false; tpl.style.display=''; return}
     tpl.hidden=true; tpl.style.display='none';
+    /* ยังไม่รู้ว่าบอทอยู่เซิร์ฟเวอร์ไหน (API ยังตอบไม่ได้) -> ไม่แสดงเซิร์ฟเวอร์ใดเลย จนกว่าเว็บจะตรวจสอบกับบอทได้ */
+    if(!botSet){
+      var n=document.createElement('div'); n.className='srvnote';
+      n.style.cssText='grid-column:1/-1;text-align:center;opacity:.8;padding:28px 12px;font-size:1rem';
+      n.textContent=API?'กำลังตรวจสอบว่าบอทอยู่ในเซิร์ฟเวอร์ไหน... (ถ้าไม่ขึ้น กดปุ่มรีเฟรชด้านบน)':'ยังเชื่อมต่อระบบตรวจสอบบอทไม่ได้';
+      box.appendChild(n); return;
+    }
     /* แสดงเฉพาะเซิร์ฟเวอร์ที่มีบอทอยู่ (เมื่อรู้รายชื่อจาก API แล้ว) */
     if(botSet)list=list.filter(function(g){return botSet.indexOf(String(g.id))>=0});
     if(botSet&&!list.length){
@@ -1948,6 +1956,7 @@ addEventListener('hashchange',function(){set(false)});addEventListener('keydown'
   $('flt').oninput=applyFilter;
   function fetchGuilds(){
     if(!tok())return;
+    botSet=null; renderGuilds();
     fetch('https://discord.com/api/users/@me/guilds?with_counts=true',{headers:authH()}).then(function(r){
       if(r.status===401){ssd('wolfTok');ssd('wolfGuilds');ssd('wolfGuild');sss('wolfAuth2','0');location.hash='#home';location.reload();throw 0}
       return r.json()}).then(function(l){
